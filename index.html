@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biodata Diri</title>
+
+  <!-- ================================================
+       CSS EKSTERNAL — dipanggil dari file style.css
+       Berisi styling utama halaman (layout, warna, font)
+       ================================================ -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ================================================
+       CSS INTERNAL — ditulis langsung di dalam <style>
+       Digunakan untuk styling khusus beberapa elemen
+       yang tidak perlu dipakai ulang di file lain
+       ================================================ -->
+  <style>
+    /* Styling untuk sosial media / kontak links */
+    .kontak-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid #f5ece0;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    /* Icon kontak */
+    .kontak-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #fdf0e0;
+      border: 1px solid #e8d5b7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    /* Label jenis kontak (Email, Instagram, dll) */
+    .kontak-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #aaa;
+      font-weight: 700;
+      display: block;
+    }
+
+    /* Nilai kontak (alamat email, username, dll) */
+    .kontak-value {
+      color: #3a3a3a;
+      font-size: 0.93rem;
+    }
+
+    /* Garis pemisah antar section */
+    .divider {
+      border: none;
+      border-top: 1px dashed #e8d5b7;
+      margin: 30px 0;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- CONTAINER UTAMA -->
+  <div class="container">
+
+    <!-- ============ HEADER BANNER ============ -->
+    <div class="header-banner">
+
+      <!-- Foto Profil -->
+      <div class="foto-wrapper">
+        <!-- 
+          Gambar profil Gua
+        -->
+        <img
+          src="profil.jpg"
+          alt="Foto Profil"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+        />
+        <span class="foto-placeholder" style="display:none;">👤</span>
+      </div>
+
+      <!-- Heading utama: nama lengkap -->
+      <h1>Muhammad Ghatan Hardanni</h1>
+
+      <p class="tagline">Mahasiswa Teknologi Informasi Universitas Muhammadiyah Yogyakarta</p>
+    </div>
+    <!-- ========== END HEADER BANNER ========== -->
+
+
+    <!-- ============ KONTEN UTAMA ============ -->
+    <div class="content">
+
+      <!-- === SECTION: DATA DIRI === -->
+      <!-- Heading section menggunakan tag <h2> -->
+      <h2 class="section-title">📋 Data Diri</h2>
+
+      <!-- 
+        Tabel biodata — menggunakan <table> untuk menyusun
+        label dan nilai secara rapi dua kolom
+      -->
+      <table class="data-table">
+        <tr>
+          <td>Nama Lengkap</td>
+          <td>Muhammad Ghatan Hardanni</td>
+        </tr>
+        <tr>
+          <td>NIM</td>
+          <td>20240140182</td>
+        </tr>
+        <tr>
+          <td>Tempat, Tanggal Lahir</td>
+          <td>Manado, 5 Maret 2007</td>
+        </tr>
+        <tr>
+          <td>Jenis Kelamin</td>
+          <td>Laki-laki</td>
+        </tr>
+        <tr>
+          <td>Agama</td>
+          <td>Islam</td>
+        </tr>
+        <tr>
+          <td>Program Studi</td>
+          <td>Teknologi Informasi</td>
+        </tr>
+        <tr>
+          <td>Universitas</td>
+          <td>Universitas Muhammadiyah Yogyakarta</td>
+        </tr>
+        <tr>
+          <!-- CSS INLINE: memberi warna berbeda pada baris terakhir -->
+          <td style="padding-bottom: 0; border: none;">Alamat</td>
+          <td style="padding-bottom: 0; border: none;">Jl. Kairagi PAAL DUA, Manado</td>
+        </tr>
+      </table>
+
+      <hr class="divider" />
+
+      <!-- === SECTION: TENTANG SAYA === -->
+      <h2 class="section-title">👤 Tentang Saya</h2>
+
+      <!-- 
+        Paragraf deskripsi diri.
+        Menggunakan tag <p> untuk setiap paragraf.
+      -->
+      <p class="bio-text">
+        Halo! Perkenalkan, nama saya <strong>Muhammad Ghatan Hardanni</strong>, mahasiswa
+        semester dua Program Studi Teknologi Informasi di Universitas Muhammadiyah Yogyakarta. 
+        Saya memiliki minat yang besar dalam dunia teknologi, khususnya dalam pengembangan web
+      </p>
+
+      <!-- Paragraf kedua dengan CSS inline untuk margin atas -->
+      <p class="bio-text" style="margin-top: 12px;">
+        Di waktu luang, saya suka Bermain Game Di Laptop Saya dan Juga Belajar Seputar IT Seperti menonton tutorial coding,
+        dan sesekali Saya juga suka berolahraga seperti Jogging dan Bermain Sepak bola. 
+
+      <hr class="divider" />
+
+      <!-- === SECTION: KONTAK === -->
+      <h2 class="section-title">📬 Kontak</h2>
+
+      <!-- Item kontak: Email -->
+      <div class="kontak-item">
+        <div class="kontak-icon">✉️</div>
+        <div>
+          <span class="kontak-label">Email</span>
+          <span class="kontak-value">muhammad.ghatan.ft24@mail.umy.ac.id</span>
+        </div>
+      </div>
+
+      <!-- Item kontak: Instagram -->
+      <div class="kontak-item">
+        <div class="kontak-icon">📸</div>
+        <div>
+          <span class="kontak-label">Instagram</span>
+          <span class="kontak-value">@ghtnhrdnni_</span>
+        </div>
+      </div>
+
+      <!-- Item kontak: GitHub -->
+      <div class="kontak-item">
+        <!-- CSS INLINE: warna border khusus untuk baris terakhir -->
+        <div class="kontak-icon" style="border-color: #3a2e26;">🐱</div>
+        <div>
+          <span class="kontak-label">GitHub</span>
+          <span class="kontak-value">github.com/Ghatan55</span>
+        </div>
+      </div>
+
+    </div>
+    <!-- ========== END KONTEN UTAMA ========== -->
+
+
+    <!-- ============ FOOTER ============ -->
+    <div class="footer">
+      <span style="letter-spacing: 2px;">✦ BIODATA DIRI ✦</span>
+      <br />
+      <span style="opacity: 0.6; font-size: 0.78rem; margin-top: 6px; display: block;">
+        Dibuat Ghatan Menggunakan HTML &amp; CSS · 2026
+      </span>
+    </div>
+    <!-- ========== END FOOTER ========== -->
+
+  </div>
+  <!-- ========== END CONTAINER ========== -->
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+/* =============================================
+   File ini adalah CSS EKSTERNAL (external CSS)
+   Dipanggil dari file index.html menggunakan tag:
+   <link rel="stylesheet" href="style.css">
+   ============================================= */
+
+/* Import font */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+
+/* === BASE STYLES === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Styling untuk body halaman */
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #fdf6ee;
+  color: #3a3a3a;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* === CONTAINER UTAMA === */
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* === HEADER / BANNER ATAS === */
+.header-banner {
+  background: linear-gradient(135deg, #c9a96e 0%, #8b6340 100%);
+  padding: 50px 40px 40px;
+  text-align: center;
+  position: relative;
+}
+
+/* Dekorasi garis tipis di atas header */
+.header-banner::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: #fff3e0;
+}
+
+/* Nama besar di header */
+.header-banner h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem;
+  color: #fff;
+  letter-spacing: 1px;
+  margin-top: 16px;
+  margin-bottom: 6px;
+}
+
+/* Subtitle / tagline */
+.header-banner .tagline {
+  color: #f5deb3;
+  font-size: 0.95rem;
+  font-weight: 300;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* === FOTO PROFIL === */
+.foto-wrapper {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  border-radius: 12px; 
+  border: 4px solid rgba(255,255,255,0.8);
+  overflow: hidden;
+  background: #e8d5b7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2); 
+}
+
+/* -------------------------------------------------------------------------------------------------------------------------- */
+/* Gambar profil */
+.foto-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Teks placeholder  */
+.foto-placeholder {
+  font-size: 3rem;
+  color: #8b6340;
+}
+
+/* === KONTEN UTAMA === */
+.content {
+  padding: 36px 40px;
+}
+
+/* === HEADING SECTION === */
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  color: #8b6340;
+  border-bottom: 2px solid #e8d5b7;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+  margin-top: 32px;
+}
+
+/* === TABEL DATA DIRI === */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Baris pada tabel */
+.data-table tr {
+  border-bottom: 1px solid #f5ece0;
+}
+
+/* Kolom label */
+.data-table td:first-child {
+  color: #999;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 12px 0;
+  width: 38%;
+}
+
+/* Kolom nilai */
+.data-table td:last-child {
+  padding: 12px 0;
+  color: #3a3a3a;
+  font-size: 0.97rem;
+}
+
+/* === PARAGRAF BIO === */
+.bio-text {
+  font-size: 0.97rem;
+  line-height: 1.85;
+  color: #555;
+  text-align: justify;
+}
+
+
+/* === FOOTER === */
+.footer {
+  background: #3a2e26;
+  color: #c9a96e;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.82rem;
+  letter-spacing: 1px;
+}
